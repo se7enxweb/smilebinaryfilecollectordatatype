@@ -10,6 +10,7 @@ class smilematrixInfo
     {
         return array( 'Name' => 'smile binaryFile collector datatype',
                       'Version' => '0.1',
+                      'Official status' => 'Approved',
                       'Copyright' => 'Smile',
                       'License'   => '',
                      );

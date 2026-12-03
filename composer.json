@@ -1,0 +1,38 @@
+{
+    "name": "se7enxweb/smilebinaryfilecollectordatatype",
+    "description": "smilebinaryfilecollectordatatype extension for Exponential",
+    "type": "exponential-extension",
+    "keywords": [
+        "exponential",
+        "exponential-extension",
+        "ezpublish-legacy"
+    ],
+    "homepage": "https://github.com/se7enxweb/smilebinaryfilecollectordatatype",
+    "authors": [
+        {
+            "name": "brookinsconsulting",
+            "homepage": "https://github.com/brookinsconsulting",
+            "role": "Original author"
+        },
+        {
+            "name": "7x",
+            "homepage": "https://se7enx.com",
+            "email": "info@se7enx.com",
+            "role": "Maintainer"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/se7enxweb/smilebinaryfilecollectordatatype/issues",
+        "source": "https://github.com/se7enxweb/smilebinaryfilecollectordatatype"
+    },
+    "require": {
+        "php": ">=8.0",
+        "se7enxweb/exponential-legacy-installer": "^2.2.6"
+    },
+    "extra": {
+        "exponential": { "status": "approved" },
+        "installer-name": "smilebinaryfilecollectordatatype",
+        "exponential-extension-name": "smilebinaryfilecollectordatatype",
+        "ezpublish-legacy-extension-name": "smilebinaryfilecollectordatatype"
+    }
+}
